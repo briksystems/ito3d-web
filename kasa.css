@@ -676,6 +676,16 @@
   filter: brightness(0.96);
 }
 
+.kz-card .kz-card__escala {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.kz-card:hover .kz-card__escala,
+.kz-card:focus-visible .kz-card__escala { opacity: 1; transform: none; }
+
 .kz-card:hover img,
 .kz-card:focus-visible img {
   transform: scale(1.05);

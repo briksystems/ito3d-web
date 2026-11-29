@@ -3,15 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ITO 3D · Objetos que ordenan tu espacio</title>
-  <meta name="description" content="Bandejas, floreros, soportes y organizadores impresos en 3D, diseñados por ITO 3D y fabricados a pedido en Colombia.">
+  <title>ITO 3D · Lámparas y objetos impresos en 3D</title>
+  <meta name="description" content="Lámparas KASA y objetos para tu casa impresos en 3D: diseño propio, fabricados a pedido en Colombia y enviados a todo el país.">
   <meta name="theme-color" content="#FFFFFF">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon-180.png">
-  <link rel="stylesheet" href="styles.css?v=20261124a">
-  <script src="catalogo.js?v=20261125a" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261129a">
+  <link rel="stylesheet" href="inicio.css?v=20261129a">
+  <script src="catalogo.js?v=20261129a" defer></script>
   <script src="script.js?v=20261124a" defer></script>
+  <script src="inicio.js?v=20261129a" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -32,9 +34,9 @@
       <nav class="main-nav" id="menu-principal" aria-label="Principal">
         <!-- Empresas y Nosotros aún no tienen página: pendiente en la maqueta -->
         <a href="index.html">Inicio</a>
+        <a href="kasa.html">Lámparas</a>
         <a href="tienda.html">Tienda</a>
         <a href="tienda.html?categoria=navidad">Navidad</a>
-        <a href="kasa.html">Lámparas KASA</a>
         <a href="cotiza.html">Cotiza tu diseño</a>
         <a href="empresas.html">Empresas</a>
         <a href="nosotros.html">Nosotros</a>
@@ -44,20 +46,84 @@
 
   <main id="contenido">
 
-    <section class="container hero">
-      <div class="hero__copy">
-        <p class="eyebrow">Hilo a hilo · Hecho en Colombia</p>
-        <h1>Objetos que ordenan tu espacio. Hechos capa a capa.</h1>
-        <p class="lead">Bandejas, floreros, soportes y organizadores diseñados por ITO 3D y fabricados a pedido para tu casa y tu escritorio.</p>
-        <div class="hero__actions">
-          <a class="btn btn--primary" href="tienda.html">Ver tienda</a>
-          <a class="btn btn--outline" href="cotiza.html">Cotiza tu diseño</a>
+    <div class="aviso-envio">Envío a toda Colombia · gratis desde $150.000 · Fabricado a pedido en 4 días hábiles</div>
+
+    <!-- Portada: lámparas, con interruptor apagada / encendida -->
+    <section class="ini-heroe" id="heroe" data-luz="off" aria-labelledby="t-heroe">
+      <div class="ini-heroe__fotos" aria-hidden="true">
+        <img class="ini-heroe__img ini-heroe__img--off" src="img/kasa/kasa-heroe-apagada.webp" alt="" decoding="async" fetchpriority="high">
+        <img class="ini-heroe__img ini-heroe__img--on" src="img/kasa/kasa-heroe-encendida.webp" alt="" decoding="async">
+      </div>
+      <div class="ini-heroe__txt">
+        <p class="ini-heroe__eyebrow">Lámparas KASA · Impresas en 3D</p>
+        <h1 id="t-heroe">Luz cálida para tus rincones.</h1>
+        <p class="ini-heroe__lead">Una base con luz y once pantallas que se cambian en un segundo. Elige el diseño y el color; nosotros la fabricamos y te la llevamos a la puerta de tu casa.</p>
+        <div class="ini-heroe__acciones">
+          <a class="btn btn--primary btn--lg" href="#lamparas">Ver las lámparas</a>
+          <a class="btn btn--glass btn--lg" href="kasa.html">Diseña la tuya</a>
         </div>
       </div>
-      <!-- FOTO PENDIENTE: portada. Reemplazar el bloque .ph por <img> con alt descriptivo -->
-      <div class="hero__media">
-        <div class="ph ph--foto"><img src="img/productos/florero-hilo-alto/florero-hilo-alto_2_ambiente.webp" alt="Florero Hilo alto con eucalipto sobre un aparador de roble" decoding="async"></div>
-        <svg class="hero__thread" viewBox="0 0 520 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-20 400 C 120 330, 180 470, 300 380 S 460 260, 560 320" fill="none" stroke="#C8402A" stroke-width="3" stroke-linecap="round" opacity="0.55"/></svg>
+      <button class="ini-interruptor" type="button" id="ini-interruptor" aria-pressed="false">
+        <span class="ini-interruptor__punto" aria-hidden="true"></span>
+        <span class="ini-interruptor__txt">Encender la luz</span>
+      </button>
+      <span class="sr-only">Foto: cinco lámparas KASA sobre una mesa; Hongo en base salvia, Ola en carbón, Gota en arena, Pétalo en hueso y Cesta en bermellón.</span>
+    </section>
+
+    <div class="ini-pagos container">
+      <span>Paga con Nequi, PSE, Bancolombia o tarjeta</span>
+      <span>Luz LED cálida con cable USB-C</span>
+      <span>Hecho en Colombia</span>
+    </div>
+
+    <!-- Las lámparas: tarjetas con dos fotos (encendida / junto a una botella de 1 L) -->
+    <section class="container section ini-lamparas" id="lamparas" aria-labelledby="t-lamparas">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">Las más pedidas</p>
+          <h2 id="t-lamparas">Once lámparas. Una base.</h2>
+        </div>
+        <a class="link-arrow" href="kasa.html">Diseña la tuya en 3D <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="ini-lamparas__nota">Pasa el cursor (o toca) una lámpara para verla junto a una botella de vidrio de 1 L.</p>
+      <div class="ini-grid" id="ini-grid"></div>
+    </section>
+
+    <!-- A tamaño real -->
+    <section class="ini-escala band" aria-labelledby="t-escala">
+      <div class="container ini-escala__in">
+        <div class="ini-escala__txt">
+          <p class="eyebrow">A tamaño real</p>
+          <h2 id="t-escala">¿De qué tamaño es? Compárala con una botella.</h2>
+          <p>Las fotos engañan. Por eso ponemos cada lámpara junto a una botella de vidrio de 1 L, de 28 cm de alto: así sabes cómo se va a ver en tu mesa de noche o tu escritorio.</p>
+          <div class="ini-escala__chips" id="ini-escala-chips" role="radiogroup" aria-label="Lámpara"></div>
+          <dl class="ini-escala__datos">
+            <div><dt>Alto</dt><dd id="ini-escala-alto">19 cm</dd></div>
+            <div><dt>Ancho</dt><dd id="ini-escala-ancho">12,1 cm</dd></div>
+            <div><dt>Base</dt><dd>10,2 cm</dd></div>
+          </dl>
+        </div>
+        <figure class="ini-escala__foto">
+          <img id="ini-escala-img" src="img/kasa/escala/kasa-escala-ola.webp" alt="Lámpara Ola junto a una botella de vidrio de 1 L" width="1000" height="1250" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Hechas una a una -->
+    <section class="container ini-hechas" aria-labelledby="t-hechas">
+      <div class="ini-hechas__fotos">
+        <figure><img src="img/kasa/kasa-escena-sistema.webp" alt="Base KASA con su luz LED y una pantalla levantada" loading="lazy" decoding="async"><figcaption>La pantalla se levanta y se cambia</figcaption></figure>
+        <figure><img src="img/kasa/kasa-escena-noche.webp" alt="Tres lámparas KASA encendidas" loading="lazy" decoding="async"><figcaption>Encendida</figcaption></figure>
+      </div>
+      <div class="ini-hechas__txt">
+        <p class="eyebrow">Hechas una a una</p>
+        <h2 id="t-hechas">Capa a capa, a pedido.</h2>
+        <ul class="ini-hechas__lista">
+          <li><b>Una base para siempre.</b> Con luz LED cálida escondida adentro y cable USB-C: se conecta a cualquier cargador de celular.</li>
+          <li><b>Pantallas intercambiables.</b> Todas encajan en la misma base, sin tornillos. Cuando quieras otra lámpara, cambias solo la pantalla.</li>
+          <li><b>PLA, de origen vegetal.</b> La imprimimos cuando la pides y sale en 4 días hábiles, a toda Colombia.</li>
+        </ul>
+        <a class="btn btn--primary" href="kasa.html">Diseñar mi lámpara</a>
       </div>
     </section>
 
@@ -92,18 +158,6 @@
             <span class="category-card__name">Tech</span>
             <span class="category-card__text">Cables, celular y portátil en orden</span>
           </a>
-      </div>
-    </section>
-
-    <section class="feature-dark on-dark" aria-labelledby="t-kasa">
-      <div class="container feature-dark__inner">
-        <div class="ph ph--foto"><img src="img/kasa/kasa-escena-noche.webp" alt="Tres lámparas KASA encendidas sobre una mesa" loading="lazy" decoding="async"></div>
-        <div class="feature-dark__copy">
-          <p class="eyebrow">Nuevo · Lámparas KASA</p>
-          <h2 id="t-kasa">Diseña tu propia lámpara.</h2>
-          <p>Una base con luz y once pantallas intercambiables. Elige el diseño y los colores, pruébala encendida y, cuando quieras otra lámpara, cambia solo la pantalla.</p>
-          <a class="btn btn--light" href="kasa.html">Diseñar mi lámpara</a>
-        </div>
       </div>
     </section>
 
