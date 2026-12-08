@@ -12,13 +12,13 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon-180.png">
-  <link rel="stylesheet" href="styles.css?v=20261129a">
-  <link rel="stylesheet" href="kasa.css?v=20261129a">
+  <link rel="stylesheet" href="styles.css?v=20261208a">
+  <link rel="stylesheet" href="kasa.css?v=20261208a">
   <script type="importmap">{"imports":{"three":"./kasa/vendor/three.module.min.js","three/addons/":"./kasa/vendor/jsm/"}}</script>
   <link rel="modulepreload" href="kasa/vendor/three.module.min.js">
-  <script src="catalogo.js?v=20261129a" defer></script>
-  <script src="script.js?v=20261124a" defer></script>
-  <script type="module" src="kasa.js?v=20261129a"></script>
+  <script src="catalogo.js?v=20261208a" defer></script>
+  <script src="script.js?v=20261208a" defer></script>
+  <script type="module" src="kasa.js?v=20261208a"></script>
 </head>
 <body class="kasa-page">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -37,7 +37,6 @@
         <a class="btn btn--wa" href="#" data-wa data-wa-text="Hola, quiero más información sobre ITO 3D.">WhatsApp</a>
       </div>
       <nav class="main-nav" id="menu-principal" aria-label="Principal">
-        <!-- Empresas y Nosotros aún no tienen página: pendiente en la maqueta -->
         <a href="index.html">Inicio</a>
         <a href="kasa.html" aria-current="page">Lámparas</a>
         <a href="tienda.html">Tienda</a>
@@ -218,6 +217,46 @@
       </div>
     </section>
 
+    <!-- 6. MÁS LÁMPARAS: las de bombillo E27, que no son del sistema KASA -->
+    <section class="band section kz-mas" aria-labelledby="kz-mas-t">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Más lámparas</p>
+            <h2 id="kz-mas-t">Otras lámparas de mesa</h2>
+          </div>
+          <a class="link-arrow" href="tienda.html?categoria=lamparas">Ver todas las lámparas <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="kz-mas__nota">Lámparas completas: base impresa, portalámparas E27, cable y bombillo LED incluidos. No son intercambiables con la base KASA.</p>
+        <div class="product-grid">
+          <a class="product-card" href="producto.html?id=lampara-hilo">
+            <div class="ph ph--lamparas ph--foto"><img src="img/productos/lampara-hilo/lampara-hilo_2_ambiente.webp" alt="Lámpara Hilo encendida" loading="lazy" decoding="async"></div>
+            <span class="product-card__name">Lámpara Hilo</span>
+            <div class="product-card__row">
+              <span data-precio="lampara-hilo">Precio a consultar</span>
+              <span class="dots" aria-label="Colores disponibles"><span class="dot dot--carbon"></span><span class="dot dot--bermellon"></span><span class="dot dot--salvia"></span></span>
+            </div>
+          </a>
+          <a class="product-card" href="producto.html?id=lampara-globo">
+            <div class="ph ph--lamparas ph--foto"><img src="img/productos/lampara-globo/lampara-globo_2_ambiente.webp" alt="Lámpara Globo encendida" loading="lazy" decoding="async"></div>
+            <span class="product-card__name">Lámpara Globo</span>
+            <div class="product-card__row">
+              <span data-precio="lampara-globo">Precio a consultar</span>
+              <span class="dots" aria-label="Colores disponibles"><span class="dot dot--carbon"></span><span class="dot dot--bermellon"></span><span class="dot dot--salvia"></span></span>
+            </div>
+          </a>
+          <a class="product-card" href="producto.html?id=lampara-campana">
+            <div class="ph ph--lamparas ph--foto"><img src="img/productos/lampara-campana/lampara-campana_2_ambiente.webp" alt="Lámpara Campana encendida" loading="lazy" decoding="async"></div>
+            <span class="product-card__name">Lámpara Campana</span>
+            <div class="product-card__row">
+              <span data-precio="lampara-campana">Precio a consultar</span>
+              <span class="dots" aria-label="Colores disponibles"><span class="dot dot--bermellon"></span><span class="dot dot--carbon"></span><span class="dot dot--salvia"></span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="kz-cta">
       <div class="container kz-cta__in">
         <h2 class="kz-h2">¿Ya sabes cuál es la tuya?</h2>
@@ -236,6 +275,7 @@
         </div>
         <div class="footer-col">
           <h2>Tienda</h2>
+          <a href="tienda.html?categoria=lamparas">Lámparas</a>
           <a href="tienda.html?categoria=casa">Casa</a>
           <a href="tienda.html?categoria=floreros">Floreros</a>
           <a href="tienda.html?categoria=gaming">Gaming</a>
@@ -250,11 +290,11 @@
         </div>
         <div class="footer-col">
           <h2>Ayuda</h2>
-          <a href="#">Preguntas frecuentes</a>
-          <a href="#">Envíos</a>
-          <a href="#">Cambios y retracto</a>
-          <a href="#">Términos</a>
-          <a href="#">Datos personales</a>
+          <a href="ayuda.html#preguntas">Preguntas frecuentes</a>
+          <a href="ayuda.html#envios">Envíos</a>
+          <a href="ayuda.html#cambios">Cambios y retracto</a>
+          <a href="ayuda.html#terminos">Términos</a>
+          <a href="ayuda.html#datos">Datos personales</a>
           <a href="https://checkout.wompi.co/l/VPOS_indO9a" target="_blank" rel="noopener">Pagar con Wompi</a>
         </div>
         <div class="footer-col">
@@ -266,7 +306,7 @@
           <span>Pagos: tarjeta, PSE y Nequi</span>
         </div>
       </div>
-      <p class="footer-legal">© 2026 ITO 3D · [RUT / NIT]</p>
+      <p class="footer-legal">© 2026 ITO 3D · Bogotá, Colombia</p>
     </div>
   </footer>
 

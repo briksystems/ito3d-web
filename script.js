@@ -805,6 +805,30 @@
     });
   }
 
+  /* Página de Ayuda: tarifas de envío y días de fabricación salen del catálogo */
+  function setupAyuda() {
+    if (CATALOGO.diasFabricacion) {
+      document.querySelectorAll("[data-dias]").forEach(function (n) { n.textContent = CATALOGO.diasFabricacion; });
+    }
+    var tabla = document.getElementById("tabla-envios");
+    var envio = CATALOGO.envio;
+    if (!tabla || !envio) return;
+    tabla.textContent = "";
+    envio.zonas.forEach(function (z) {
+      var tr = document.createElement("tr");
+      tr.appendChild(crear("th", "", z.nombre)).setAttribute("scope", "row");
+      if (z.base === null || z.base === undefined) {
+        tr.appendChild(crear("td", "", "Se cotiza por WhatsApp")).setAttribute("colspan", "2");
+      } else {
+        tr.appendChild(crear("td", "", PESOS.format(z.base)));
+        tr.appendChild(crear("td", "", PESOS.format(z.kgExtra)));
+      }
+      tabla.appendChild(tr);
+    });
+    var gratis = document.getElementById("envio-gratis");
+    if (gratis && envio.gratisDesde) gratis.textContent = "El envío es gratis en pedidos desde " + PESOS.format(envio.gratisDesde) + ".";
+  }
+
   /* 5. Menú del celular ------------------------------------------------- */
 
   function setupMenu() {
@@ -858,7 +882,7 @@
     document.getElementById("spec-material").textContent = mat ? mat.detalle : "[MATERIAL]";
     document.getElementById("producto-ejemplo").hidden = !p.ejemplo;
     document.getElementById("producto-dias").textContent =
-      (p.dias ? "Se fabrica en " + p.dias + " días hábiles" : "Tiempo de fabricación a confirmar") + " · envío a todo el país" + (CATALOGO.envio ? ", gratis desde " + PESOS.format(CATALOGO.envio.gratisDesde) : "");
+      ((p.dias || CATALOGO.diasFabricacion) ? "Se fabrica en " + (p.dias || CATALOGO.diasFabricacion) + " días hábiles" : "Tiempo de fabricación a confirmar") + " · envío a todo el país" + (CATALOGO.envio ? ", gratis desde " + PESOS.format(CATALOGO.envio.gratisDesde) : "");
 
     var crumb = document.getElementById("crumb-cat");
     if (cat && crumb) {
@@ -1224,6 +1248,7 @@
   setupTienda();
   setupCarrito();
   setupPrecios();
+  setupAyuda();
   setupProduct();
   setupQuoteForm();
   setupEmpresaForm();

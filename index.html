@@ -9,10 +9,10 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon-180.png">
-  <link rel="stylesheet" href="styles.css?v=20261129a">
+  <link rel="stylesheet" href="styles.css?v=20261208a">
   <link rel="stylesheet" href="inicio.css?v=20261129a">
-  <script src="catalogo.js?v=20261129a" defer></script>
-  <script src="script.js?v=20261124a" defer></script>
+  <script src="catalogo.js?v=20261208a" defer></script>
+  <script src="script.js?v=20261208a" defer></script>
   <script src="inicio.js?v=20261129a" defer></script>
 </head>
 <body>
@@ -32,7 +32,6 @@
         <a class="btn btn--wa" href="#" data-wa data-wa-text="Hola, quiero más información sobre ITO 3D.">WhatsApp</a>
       </div>
       <nav class="main-nav" id="menu-principal" aria-label="Principal">
-        <!-- Empresas y Nosotros aún no tienen página: pendiente en la maqueta -->
         <a href="index.html">Inicio</a>
         <a href="kasa.html">Lámparas</a>
         <a href="tienda.html">Tienda</a>
@@ -71,7 +70,7 @@
     </section>
 
     <div class="ini-pagos container">
-      <span>Paga con Nequi, PSE, Bancolombia o tarjeta</span>
+      <span>Paga con tarjeta, PSE o Nequi</span>
       <span>Luz LED cálida con cable USB-C</span>
       <span>Hecho en Colombia</span>
     </div>
@@ -133,6 +132,11 @@
         <a href="tienda.html">Ver toda la tienda</a>
       </div>
       <div class="category-grid">
+          <a class="category-card" href="tienda.html?categoria=lamparas">
+            <div class="ph ph--lamparas ph--foto"><img src="img/kasa/kasa-escena-noche.webp" alt="Tres lámparas KASA encendidas sobre una mesa" loading="lazy" decoding="async"></div>
+            <span class="category-card__name">Lámparas</span>
+            <span class="category-card__text">KASA, Hilo, Globo y Campana</span>
+          </a>
           <a class="category-card" href="tienda.html?categoria=navidad">
             <div class="ph ph--casa ph--foto"><img src="img/productos/adorno-personalizado/adorno-personalizado_2_ambiente.webp" alt="Adornos navideños con nombre en el árbol" loading="lazy" decoding="async"></div>
             <span class="category-card__name">Navidad</span>
@@ -275,6 +279,7 @@
         </div>
         <div class="footer-col">
           <h2>Tienda</h2>
+          <a href="tienda.html?categoria=lamparas">Lámparas</a>
           <a href="tienda.html?categoria=casa">Casa</a>
           <a href="tienda.html?categoria=floreros">Floreros</a>
           <a href="tienda.html?categoria=gaming">Gaming</a>
@@ -289,11 +294,11 @@
         </div>
         <div class="footer-col">
           <h2>Ayuda</h2>
-          <a href="#">Preguntas frecuentes</a>
-          <a href="#">Envíos</a>
-          <a href="#">Cambios y retracto</a>
-          <a href="#">Términos</a>
-          <a href="#">Datos personales</a>
+          <a href="ayuda.html#preguntas">Preguntas frecuentes</a>
+          <a href="ayuda.html#envios">Envíos</a>
+          <a href="ayuda.html#cambios">Cambios y retracto</a>
+          <a href="ayuda.html#terminos">Términos</a>
+          <a href="ayuda.html#datos">Datos personales</a>
           <a href="https://checkout.wompi.co/l/VPOS_indO9a" target="_blank" rel="noopener">Pagar con Wompi</a>
         </div>
         <div class="footer-col">
@@ -305,7 +310,7 @@
           <span>Pagos: tarjeta, PSE y Nequi</span>
         </div>
       </div>
-      <p class="footer-legal">© 2026 ITO 3D · [RUT / NIT]</p>
+      <p class="footer-legal">© 2026 ITO 3D · Bogotá, Colombia</p>
     </div>
   </footer>
 

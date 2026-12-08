@@ -263,6 +263,10 @@ p {
 .ph--tech {
   background: var(--ph-tech);
 }
+.ph--lamparas,
+.ph--navidad {
+  background: var(--ph-casa);
+}
 
 /* Fotos reales dentro de los bloques .ph */
 .ph--foto {
@@ -1446,7 +1450,7 @@ textarea:user-invalid {
   }
 
   .category-grid {
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
   }
 
@@ -2536,3 +2540,23 @@ html:has(dialog[open]) {
 .gallery {
   scroll-margin-top: calc(var(--header-h) + 12px);
 }
+
+/* ==========================================================================
+   AYUDA: preguntas frecuentes, envíos, cambios, términos y datos
+   ========================================================================== */
+.ayuda { scroll-margin-top: 90px; }
+.ayuda h2 { margin-bottom: 16px; }
+.ayuda-indice { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.ayuda-indice a { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; font-weight: 600; text-decoration: none; color: inherit; }
+.ayuda-indice a:hover { border-color: currentColor; }
+.ayuda__texto { max-width: 720px; }
+.ayuda__texto h3 { margin: 24px 0 8px; font-size: 18px; }
+.ayuda__texto p { margin: 0 0 12px; color: var(--muted); line-height: 1.65; }
+.faq { max-width: 760px; }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; font-size: 17px; font-weight: 700; cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-size: 22px; line-height: 1; color: var(--accent); transition: transform 0.3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { padding-bottom: 18px; color: var(--muted); line-height: 1.6; max-width: 62ch; }
+.faq a, .ayuda__texto a { color: inherit; text-decoration: underline; }
