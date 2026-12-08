@@ -856,3 +856,15 @@
 @media (prefers-reduced-motion: reduce) {
   .kz-taller, .kz-escena__nombre span, .kz-card img, .kz-pant, .kz-color { transition: none; }
 }
+
+/* 6. MÁS LÁMPARAS (Hilo, Globo y Campana, con bombillo E27) */
+.kz-mas__nota {
+  max-width: 640px;
+  margin: -8px 0 24px;
+  color: var(--muted, #6b6b6b);
+}
+@media (min-width: 768px) {
+  .kz-mas .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

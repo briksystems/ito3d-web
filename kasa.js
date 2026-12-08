@@ -695,7 +695,7 @@ function galeria() {
     b.innerHTML = `<img src="img/kasa/kasa-${p.id}.webp?v=${V}" alt="Lámpara KASA ${p.nombre} encendida" loading="lazy" decoding="async">
       <img class="kz-card__escala" src="img/kasa/escala/kasa-escala-${p.id}.webp?v=${V}" alt="Lámpara ${p.nombre} junto a una botella de vidrio de 1 L" loading="lazy" decoding="async">
       <span class="kz-card__go">Probarla</span>
-      <span class="kz-card__txt"><span class="kz-card__n">${p.nombre}</span><span class="kz-card__m">${m ? (m.H / 10).toFixed(1).replace(".", ",") + " cm" : ""}</span></span>`;
+      <span class="kz-card__txt"><span class="kz-card__n">${p.nombre}</span><span class="kz-card__m">${m ? ((m.H + 15) / 10).toFixed(1).replace(".", ",").replace(/,0$/, "") + " cm de alto" : ""}</span></span>`;
     b.addEventListener("click", () => window.kasaProbar && window.kasaProbar(p.id));
     g.appendChild(b);
   });
